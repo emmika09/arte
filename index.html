@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Ejercicio Emma</title>
+</head>
+
+<body>
+
+<div class="h1">  
+    <h1>Vincent van Gogh</h1> 
+
+<p>
+Vincent van Gogh fue uno de los artistas más influyentes y revolucionarios de la historia del arte. Su pintura marcó un antes y un después en la manera de expresar emociones a través del color y la pincelada. Más que representar fielmente la realidad, Van Gogh buscaba transmitir lo que sentía frente a ella: la fuerza del viento en un campo de trigo, la intensidad de la noche o la calma silenciosa de una habitación.
+
+Su estilo se caracteriza por el uso de colores vivos, contrastes intensos y pinceladas gruesas y dinámicas que parecen estar en constante movimiento. Esta técnica no solo aportaba textura a sus obras, sino que también les daba una energía casi palpable. Cada cuadro refleja una profunda conexión entre el artista y su entorno, convirtiendo escenas cotidianas en imágenes cargadas de emoción y significado.
+
+A lo largo de su trayectoria artística desarrolló una identidad visual única, alejándose de las normas tradicionales de su tiempo. Su manera de pintar influyó en movimientos posteriores como el expresionismo y abrió el camino a nuevas formas de entender el arte como medio de expresión personal. Aunque en su época no recibió el reconocimiento que merecía, hoy su obra es admirada en los museos más importantes del mundo y sus cuadros se encuentran entre los más valorados del mercado artístico.
+
+Más allá de su técnica, Van Gogh es recordado como un creador apasionado, constante y profundamente comprometido con su arte. Su legado no solo vive en sus pinturas, sino también en la huella que dejó en la historia cultural, inspirando a generaciones de artistas y amantes del arte que encuentran en sus obras una fuente inagotable de emoción, sensibilidad y belleza.
+</p>
+	<h2 style="text-align:center;">Vida y curiosidades</h2>
+
+<div style="width:70%; margin:20px auto; font-size:18px;">
+
+<p>Vincent van Gogh nació en 1853 en los Países Bajos. Antes de dedicarse completamente a la pintura, trabajó como comerciante de arte y predicador.</p>
+
+<p>En solo 10 años produjo más de 900 pinturas y más de 1.600 dibujos, lo que demuestra su enorme dedicación.</p>
+
+<p>Durante su vida sufrió problemas de salud mental y dificultades económicas. Su hermano Theo fue su mayor apoyo.</p>
+
+<p>Aunque solo vendió un cuadro en vida, hoy sus obras se encuentran entre las más valiosas del mundo.</p>
+
+<p>Murió en 1890 en Francia, pero su legado influyó profundamente en el arte moderno.</p>
+
+</div>
+	
+
+<img src="assets/vicent.jpg" alt="Vincent van Gogh">
+	
+	<div style="text-align:center; margin:30px;">
+
+<button onclick="mensaje1()" style="padding:10px 20px; margin:10px;">
+Curiosidad 1
+</button>
+
+<button onclick="mensaje2()" style="padding:10px 20px; margin:10px;">
+Curiosidad 2
+</button>
+
+<button onclick="mensaje3()" style="padding:10px 20px; margin:10px;">
+Curiosidad 3
+</button>
+
+</div>
+
+</div>
+
+
+<div class="container">
+<table>
+    <tr>
+        <th>Biografía</th>
+        <th>Estilo</th>
+        <th>Legado</th>
+    </tr>
+    <tr>
+        <td>Pintor neerlandés del siglo XIX, dedicado por completo al arte en la última etapa de su vida</td>
+        <td>Uso de colores intensos, pinceladas gruesas y gran expresividad emocional.</td>
+        <td>Considerado uno de los artistas más influyentes del arte moderno.</td>
+    </tr>
+    <tr>
+        <td>Desarrolló su carrera principalmente en Francia, donde creó la mayoría de sus obras más conocidas.</td>
+        <td>Representación subjetiva de la realidad, priorizando la emoción sobre el detalle preciso</td>
+        <td>Sus pinturas se exhiben en los museos más importantes del mundo.</td>
+    </tr>
+    <tr>
+        <td>Produjo una enorme cantidad de obras en pocos años de trabajo artístico</td>
+        <td>Técnica de impasto que aporta textura y movimiento a sus cuadros</td>
+        <td>Inspiró movimientos posteriores como el expresionismo.</td>
+    </tr>
+</table>
+</div>
+
+
+<h2 style="text-align:center;">Cuadros más importantes</h2>
+
+<div style="width:70%; margin:20px auto; font-size:18px;">
+
+<p><strong>La noche estrellada (1889)</strong> – Pintada en el hospital de Saint-Rémy. El cielo parece moverse con energía.</p>
+
+<p><strong>Los girasoles (1888)</strong> – Representan amistad y esperanza. Usó amarillos muy intensos.</p>
+
+<p><strong>La habitación en Arlés (1888)</strong> – Refleja tranquilidad y vida cotidiana.</p>
+
+<p><strong>Campo de trigo con cuervos (1890)</strong> – Una de sus últimas obras, con fuerte dramatismo.</p>
+
+</div>
+
+<div style="text-align: center; margin:30px;">
+<video id="vi" width="640" height="360" autplay="true" controls>
+  <source src="assets/videoart.mp4" type="video/mp4">
+  Tu navegador no soporta el elemento de video.
+</video>
+	</div>
+           <br>
+    <br>
+    <div style="text-align: center; margin:30px;">
+    <button onclick="velocidad(0)" type="button">pausa</button>
+    <button onclick="velocidad(1)" type="button">play</button>
+    <button onclick="velocidad(0.5)" type="button">x 1/2</button>
+    <button onclick="velocidad(2)" type="button">x 2</button>
+    <button onclick="velocidad(4)" type="button">x4</button>
+    
+    
+    <button onclick="sonido(true)" type="button">sonido off </button>
+    <button onclick="sonido(false)" type="button">sonido on </button>
+    
+    <button onclick="pantalla()" type="button">pantalla completa </button>
+    
+    <form action="" name="form_vel" onsubmit="leer_vel(); return false">
+   <input type="text" size ="4" value="1" name="numero">
+    <input type="submit" value="velocidad">
+    </form>
+        <script>
+        var video=document.getElementById("vi");
+            
+            function pantalla()
+            {
+                video.requestFullscreen();
+            }
+            function sonido(cc)
+            {
+                video.muted=cc;
+            }
+            function leer_vel()
+            {
+                var aa=form_vel.numero.value;
+                velocidad(number(aa));
+            }
+            function velocidad(v)
+            {
+                video.playbackRate=v;
+            }
+            
+        function mensaje1(){
+    alert("Van Gogh pintó más de 900 obras en solo 10 años.");
+}
+
+function mensaje2(){
+    alert("¿Sabías que solo vendió un cuadro en toda su vida?");
+}
+
+function mensaje3(){
+    alert("Su obra 'La noche estrellada' es una de las más famosas del mundo.");
+}
+        </script>
+        
+    <div class="h1">  
+    <h1>Pincha las fotos y descubriras más info:</h1>     
+       <div style="text-align: center; margin:30px;"> 
+        
+<div class="container">
+    <div class="galeria">
+        <a href="https://es.wikipedia.org/wiki/Vincent_van_Gogh" target="_blank">
+            <div class="imagen1"></div>
+        </a>
+        <a href="https://www.musee-orsay.fr/" target="_blank">
+            <div class="imagen2"></div>
+        </a>
+        <a href="https://www.vangoghmuseum.nl/" target="_blank">
+            <div class="imagen3"></div>
+        </a>
+        <a href="https://www.moma.org/" target="_blank">
+            <div class="imagen4"></div>
+        </a>
+    </div>
+</div>
+
+    
+</body>
+</html>
